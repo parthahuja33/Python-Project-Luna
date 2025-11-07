@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+.tox/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# Environment & Config
+.env
+.env.local
+.env.*.local
+config.toml
+secrets.toml
+*.secret
+
+# Luna specific
+luna.db
+*.log
+logs/
+pywhatkit_dbs.txt
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+*.whl
+*.tar.gz
+
+# Documentation
+docs/_build/
+site/
+
+# Pre-commit
+.pre-commit-config.yaml.backup
+
+# Legacy code (archived v1.x)
+legacy/
+*.lnk
+*.whl
+*.pptx
+*.docx
+
